@@ -172,8 +172,6 @@ other:
   - 1.0
   - 1.0
   - 1.0
-  - 1.0
-  - 1.0
   yjit:
   - 1.96
   - 1.48
@@ -184,7 +182,6 @@ other:
   - 1.58
   - 1.63
   - 1.49
-  - 2.56
   - 2.45
   - 1.5
   - 1.22
@@ -204,7 +201,6 @@ other:
   - 1.7
   - 1.23
   - 4.8
-  - 2.13
   - 1.5
   - 4.1
   - 2.46
@@ -218,7 +214,6 @@ other:
   - 1.91
   - 2.08
   - 1.76
-  - 4.88
   - 2.62
   - 1.46
   - 1.38
@@ -238,7 +233,6 @@ other:
   - 1.35
   - 1.31
   - 3.96
-  - 2.25
   - 1.28
   - 5.73
   - 2.61
@@ -252,7 +246,6 @@ other:
   - addressable-parse
   - addressable-setters
   - addressable-to-s
-  - binarytrees
   - blurhash
   - erubi
   - etanni
@@ -272,14 +265,11 @@ other:
   - rack
   - ruby-json
   - rubyboy
-  - rubykon
   - splay
   - sudoku
   - tinygql
   rss:
     no_jit:
-    - 1.0
-    - 1.0
     - 1.0
     - 1.0
     - 1.0
@@ -321,7 +311,6 @@ other:
     - 1.14
     - 1.11
     - 1.11
-    - 1.04
     - 1.09
     - 1.04
     - 1.02
@@ -341,7 +330,6 @@ other:
     - 1.1
     - 1.05
     - 1.21
-    - 1.1
     - 1.06
     - 1.06
     - 1.09
@@ -355,7 +343,6 @@ other:
     - 1.09
     - 1.04
     - 1.11
-    - 1.2
     - 1.16
     - 0.93
     - 1.12
@@ -375,7 +362,6 @@ other:
     - 1.08
     - 1.12
     - 1.75
-    - 1.13
     - 5.76
     - 1.13
     - 1.1
@@ -389,7 +375,6 @@ other:
     - addressable-parse
     - addressable-setters
     - addressable-to-s
-    - binarytrees
     - blurhash
     - erubi
     - etanni
@@ -409,13 +394,11 @@ other:
     - rack
     - ruby-json
     - rubyboy
-    - rubykon
     - splay
     - sudoku
     - tinygql
 micro:
   no_jit:
-  - 1.0
   - 1.0
   - 1.0
   - 1.0
@@ -459,7 +442,6 @@ micro:
   - 4.79
   - 4.31
   - 33.01
-  - 5.63
   - 70.8
   - 2.96
   - 10.71
@@ -488,7 +470,6 @@ micro:
   - 8.05
   - 9.15
   - 39.39
-  - 4.01
   - 215.95
   - 2.88
   - 19.48
@@ -517,7 +498,6 @@ micro:
   - object-new-initialize
   - object-new-no-escape
   - respond_to
-  - ruby-xor
   - send_bmethod
   - send_cfunc_block
   - send_rubyfunc_block
@@ -532,7 +512,6 @@ micro:
   - throw
   rss:
     no_jit:
-    - 1.0
     - 1.0
     - 1.0
     - 1.0
@@ -576,7 +555,6 @@ micro:
     - 1.04
     - 1.04
     - 1.49
-    - 1.04
     - 1.51
     - 1.07
     - 1.23
@@ -605,7 +583,6 @@ micro:
     - 1.08
     - 1.08
     - 1.55
-    - 1.08
     - 1.67
     - 1.13
     - 1.42
@@ -634,7 +611,6 @@ micro:
     - object-new-initialize
     - object-new-no-escape
     - respond_to
-    - ruby-xor
     - send_bmethod
     - send_cfunc_block
     - send_rubyfunc_block
