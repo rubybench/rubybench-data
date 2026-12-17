@@ -443,6 +443,7 @@ micro:
   - 1.0
   - 1.0
   - 1.0
+  - 1.0
   yjit:
   - 5.65
   - 7.23
@@ -450,6 +451,7 @@ micro:
   - 16.26
   - 5.47
   - 7.31
+  - 3.05
   - 9.0
   - 12.72
   - 1.89
@@ -479,6 +481,7 @@ micro:
   - 27.46
   - 6.57
   - 48.95
+  - 2.89
   - 9.55
   - 17.1
   - 16.48
@@ -508,6 +511,7 @@ micro:
   - attr_accessor
   - block_methods
   - cfunc_itself
+  - deep_freeze
   - fib
   - getivar
   - getivar-module
@@ -560,6 +564,7 @@ micro:
     - 1.0
     - 1.0
     - 1.0
+    - 1.0
     yjit:
     - 1.99
     - 1.32
@@ -567,6 +572,7 @@ micro:
     - 1.2
     - 1.04
     - 1.24
+    - 1.06
     - 1.16
     - 1.29
     - 1.07
@@ -596,6 +602,7 @@ micro:
     - 1.35
     - 1.08
     - 1.63
+    - 1.13
     - 1.2
     - 1.41
     - 1.19
@@ -625,6 +632,7 @@ micro:
     - attr_accessor
     - block_methods
     - cfunc_itself
+    - deep_freeze
     - fib
     - getivar
     - getivar-module
